@@ -1,0 +1,1 @@
+// Placeholder: products listing route.
